@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "md-global-market",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "md_global_market",
+      "database_id": "549f2a34-332d-4e94-a097-3d71abfb186b",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    { "binding": "FICHIERS", "bucket_name": "md-global-market-fichiers" }
+  ]
+}
