@@ -78,6 +78,8 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}
 .marques{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;list-style:none;margin:0;padding:0}
 .marques li{font-weight:800;font-size:20px;letter-spacing:-.01em;color:#2B2B2B}
 .marques li.sh{letter-spacing:.14em;font-size:18px}
+.marques a{display:block;padding:0 8px;border-radius:10px;color:inherit;text-decoration:none;text-align:center}.marques a:hover{background:var(--bg)}.marques small{display:block;margin-top:2px;font:600 12px/1.3 Inter,system-ui,sans-serif;letter-spacing:0;color:#555}.marques li{padding:4px 0}
+@supports(-webkit-touch-callout:none){.marques a{pointer-events:none}.marques small{display:none}}
 /* Sections */
 section.s{padding:44px 0}section[id]{scroll-margin-top:64px}
 .tt{margin:0 0 22px}.tt h2{font-size:clamp(25px,6.4vw,34px);line-height:1.15;letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
@@ -227,7 +229,7 @@ ${HEAD_PWA}<style>${CSS}</style></head><body>
 <div class="badge">${I(IC.pkg)}<div><b>Prix exact avant de payer</b>Transport calculé au kilo</div></div></div>
 </div></section>
 
-<div class="strip"><div class="wrap"><ul class="marques" aria-label="Boutiques où vous pouvez commander"><li class="sh">SHEIN</li><li>Alibaba</li><li>Pinduoduo</li></ul></div></div>
+<div class="strip"><div class="wrap"><ul class="marques" aria-label="Boutiques où vous pouvez commander"><li class="sh"><a href="https://play.google.com/store/apps/details?id=com.zzkko" target="_blank" rel="noopener">SHEIN<small>Télécharger l'application</small></a></li><li><a href="https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon" target="_blank" rel="noopener">Alibaba<small>Télécharger l'application</small></a></li><li>Pinduoduo</li></ul></div></div>
 
 <section class="s" id="comment"><div class="wrap">
 <div class="tt"><p class="k">Comment ça marche</p><h2>Trois étapes, c'est tout.</h2></div>
