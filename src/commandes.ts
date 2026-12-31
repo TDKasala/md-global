@@ -10,11 +10,10 @@ export const commandes = new Hono<{ Bindings: Env; Variables: Vars }>();
 
 export type Site = "shein" | "alibaba" | "pinduoduo";
 const SITES: Record<Site, { nom: string; lettre: string; lien: string; boutonTexte: string; note?: string }> = {
-  shein: { nom: "Shein", lettre: "S", lien: "https://play.google.com/store/apps/details?id=com.zzkko", boutonTexte: "Ouvrir Shein" },
-  alibaba: { nom: "Alibaba", lettre: "A", lien: "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon", boutonTexte: "Ouvrir Alibaba" },
+  shein: { nom: "Shein", lettre: "S", lien: "https://www.shein.com", boutonTexte: "Ouvrir Shein" },
+  alibaba: { nom: "Alibaba", lettre: "A", lien: "https://www.alibaba.com", boutonTexte: "Ouvrir Alibaba" },
   pinduoduo: {
     nom: "Pinduoduo", lettre: "P", lien: "https://www.pinduoduo.com", boutonTexte: "Ouvrir Pinduoduo",
-    note: "Pinduoduo n'est pas sur le Play Store. Le bouton ouvre son site.",
   },
 };
 

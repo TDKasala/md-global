@@ -27,7 +27,7 @@ button,.btn{display:block;width:100%;text-align:center;font:inherit;font-weight:
 .foot{text-align:center;font-size:14px;color:var(--muted);margin-top:14px}.foot a{color:#111;font-weight:700}
 .tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;align-items:center;gap:14px;margin-bottom:12px;color:inherit;text-decoration:none}
 .ic{width:46px;height:46px;border-radius:12px;background:#111;color:var(--g);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:none}
-.tb{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}.tb .tile{border:0;border-radius:0;margin:0}.tb .app{display:flex;align-items:center;justify-content:center;min-height:44px;border-top:1px solid var(--line);font-size:13px;font-weight:600;color:inherit;text-decoration:none}@supports(-webkit-touch-callout:none){.tb .app{display:none}}
+.tb{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}.tb .tile{border:0;border-radius:0;margin:0}.tb .site{display:flex;align-items:center;justify-content:center;min-height:44px;border-top:1px solid var(--line);font-size:13px;font-weight:600;color:inherit;text-decoration:none}
 .tile .t{font-weight:700}.tile .s{font-size:13px;color:var(--muted)}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
 .vide{color:var(--muted);font-size:14px}
@@ -100,9 +100,9 @@ export type Client = { id: number; nom: string; post_nom: string; telephone: str
 export function accueil(c: Client): string {
   return page("Accueil", `
 <h1>Bonjour ${esc(c.nom)}</h1><p class="sub">Où voulez-vous acheter ?</p>
-<div class="tb"><a class="tile" href="/shein"><div class="ic">S</div><div><div class="t">Shein</div><div class="s">Commandez sur Shein, on livre</div></div></a><a class="app" href="https://play.google.com/store/apps/details?id=com.zzkko" target="_blank" rel="noopener" aria-label="Télécharger l'application Shein">Télécharger l'application</a></div>
-<div class="tb"><a class="tile" href="/lien/alibaba"><div class="ic">A</div><div><div class="t">Alibaba</div><div class="s">Collez le lien, on achète pour vous</div></div></a><a class="app" href="https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon" target="_blank" rel="noopener" aria-label="Télécharger l'application Alibaba">Télécharger l'application</a></div>
-<a class="tile" href="/lien/pinduoduo"><div class="ic">P</div><div><div class="t">Pinduoduo</div><div class="s">Collez le lien, on achète pour vous</div></div></a>`, { connecte: true, actif: "accueil" });
+<div class="tb"><a class="tile" href="/shein"><div class="ic">S</div><div><div class="t">Shein</div><div class="s">Commandez sur Shein, on livre</div></div></a><a class="site" href="https://www.shein.com" target="_blank" rel="noopener" aria-label="Voir le site Shein">Voir le site</a></div>
+<div class="tb"><a class="tile" href="/lien/alibaba"><div class="ic">A</div><div><div class="t">Alibaba</div><div class="s">Collez le lien, on achète pour vous</div></div></a><a class="site" href="https://www.alibaba.com" target="_blank" rel="noopener" aria-label="Voir le site Alibaba">Voir le site</a></div>
+<div class="tb"><a class="tile" href="/lien/pinduoduo"><div class="ic">P</div><div><div class="t">Pinduoduo</div><div class="s">Collez le lien, on achète pour vous</div></div></a><a class="site" href="https://www.pinduoduo.com" target="_blank" rel="noopener" aria-label="Voir le site Pinduoduo">Voir le site</a></div>`, { connecte: true, actif: "accueil" });
 }
 
 export function bientot(titre: string): string {
